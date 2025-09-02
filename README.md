@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi there! <img src="https://slackmojis.com/emojis/14194-hello_jump/download" width="25"/>
 
-<!--
-**minanix/minanix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Mina, a software engineer in London. 
 
-Here are some ideas to get you started:
+I recently completed the 16-week CFGDegree with [Code First Girls](https://codefirstgirls.com/) and 
+am soon to start work as a software engineer at the Bank of America.   
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm excited to take any opportunity to learn more and look forward to sharing more work and personal 
+project updates in the near future.   
+
+#### Let's connect!
+[<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />](https://linkedin.com/in/minanixon)
+
+
+
+
+
